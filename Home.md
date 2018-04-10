@@ -1,8 +1,8 @@
-Neste UI-KIT iremos disponibilizar o markup e a estilização básica de alguns elementos de interface. Estes componentes podem ser re-utilizados na construção de novas interfaces.
+Neste UI-KIT iremos disponibilizar o markup e a estilização básica de alguns elementos de interface. Estes componentes podem ser re-utilizados em outras e novas aplicações.
 
-A premissa é que na renderização inicial no browser - First Meaningful Paint - estes componentes sejam atraentes, expressando o look-and-feel da marca.
+O intuito é de que na renderização inicial no browser - First Meaningful Paint - estas aplicações sejam atraentes, expressando o look-and-feel da marca.
 
-Estes componentes e suas dependências serão mantidos pelo time de front-end da MaxMilhas com a colaboração de terceiros, o que significa que este projeto não é fechado e será constantemente evoluído a medida que novos componentes são criados ou com a atualização dos style-guides.
+Estes componentes e suas dependências serão mantidos pelo time de front-end da MaxMilhas com a colaboração de terceiros, o que significa que este projeto não é fechado e será constantemente evoluído a medida com a atualização dos style-guides.
 
 # Requisitos não funcionais
 * Marcação de componentes semântica e acessível
