@@ -5,6 +5,5 @@ Inicialmente o intuito desse projeto é o de melhorar a componentização dos el
 Estes componentes e suas dependências serão mantidos pelo time de front-end da MaxMilhas com a colaboração de terceiros, o que significa que este projeto não é fechado e será constantemente evoluído a cada atualização dos style-guides e padrões de código.
 
 # Tecnologias inclusas
-# Requisitos do ambiente
-# Instalação e modo DEV
-# Build
+# Requisitos para instalação (DEV)
+# Build / Distribuição
