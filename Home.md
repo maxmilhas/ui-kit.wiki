@@ -21,11 +21,6 @@ Estes componentes e suas dependências serão mantidos pelo time de front-end da
 * Família de ícones
 
 # Tecnologias inclusas
-Webpack
-SCSS (Sass)
-
 # Requisitos do ambiente
-
 # Instalação e modo DEV
-
 # Build
