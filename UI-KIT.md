@@ -1,4 +1,4 @@
-Neste UI-KIT iremos disponibilizar o markup e a estilização básica de alguns elementos de interface. Estes componentes podem ser re-utilizados em outras e novas aplicações.
+Neste UI-KIT iremos disponibilizar o markup e a estilização básica de alguns elementos de interface. Estes componentes podem ser re-utilizados em outras aplicações.
 
 O intuito é de que na renderização inicial no browser - First Meaningful Paint - estas aplicações sejam atraentes, expressando o look-and-feel da marca.
 
