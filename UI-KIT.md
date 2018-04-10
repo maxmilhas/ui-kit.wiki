@@ -1,6 +1,6 @@
 Neste UI-KIT iremos disponibilizar o markup e a estilização básica de alguns elementos de interface. Estes componentes podem ser re-utilizados em outras aplicações.
 
-O intuito é de que na renderização inicial no browser - First Meaningful Paint - estas aplicações sejam atraentes, expressando o look-and-feel da marca.
+Inicialmente o intuito desse projeto é o de melhorar a componentização dos elementos de interface e a padronização dos estilos que consideramos serem importantes para a experiência e performance, principalmente em relação a renderização inicial no browser - First Meaningful Paint - e também garantir que estes componentes sejam atraentes e funcionais, expressando o look-and-feel da marca.
 
 Estes componentes e suas dependências serão mantidos pelo time de front-end da MaxMilhas com a colaboração de terceiros, o que significa que este projeto não é fechado e será constantemente evoluído a medida com a atualização dos style-guides.
 
