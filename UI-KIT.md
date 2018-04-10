@@ -19,3 +19,14 @@ Estes componentes e suas dependências serão mantidos pelo time de front-end da
 * Cores, backgrounds e bordas
 * Tipografia **Ex.** `Títuos, Leads, Parágrafos, Listas etc`
 * Família de ícones
+
+# Tecnologias inclusas
+Webpack
+SCSS (Sass)
+
+# Requisitos do ambiente
+
+# Instalação e modo DEV
+
+# Build
+
